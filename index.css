@@ -84,6 +84,8 @@ button, input, textarea { font: inherit; }
 .room-card h3 { font-family: 'Playfair Display', serif; font-size: 1.35rem; }
 .room-tag { border-radius: 999px; background: #edf2eb; padding: .35rem .6rem; color: #486a59; font-size: .7rem; white-space: nowrap; }
 .room-card p { margin: .7rem 0 1.2rem; color: rgb(24 53 47 / .65); font-size: .9rem; line-height: 1.65; }
+.room-card .room-price { margin: -.35rem 0 1.2rem; color: #28584b; font-size: .95rem; font-weight: 700; }
+.room-price span { color: rgb(24 53 47 / .58); font-size: .78rem; font-weight: 500; }
 .room-link { display: flex; justify-content: space-between; border-top: 1px solid rgb(24 53 47 / .1); padding-top: 1rem; color: #28584b; font-size: .85rem; font-weight: 700; }
 .quote-band { background: radial-gradient(ellipse at 15% 0%, rgb(200 135 98 / .35), transparent 38%), #18352f; }
 .faq-item { padding: 1.2rem 0; }

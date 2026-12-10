@@ -74,10 +74,14 @@ document.querySelector('#contact-form')?.addEventListener('submit', (event) => {
     if (occupied) throw new Error('Kamar tersebut sudah dipesan pada tanggal yang dipilih. Silakan pilih kamar atau tanggal lain.');
 
     const roomType = roomNumber <= 20
-      ? { name: 'Deluxe Room', rate: 800000 }
+      ? { name: 'Deluxe Room', rate: 800000, maxGuests: 2 }
       : roomNumber <= 30
-        ? { name: 'Suite Room', rate: 1200000 }
-        : { name: 'Family Room', rate: 1500000 };
+        ? { name: 'Suite Room', rate: 1200000, maxGuests: 3 }
+        : { name: 'Family Room', rate: 1500000, maxGuests: 5 };
+    const guestCount = Number(String(data.get('tamu')).split(' ')[0]);
+    if (guestCount > roomType.maxGuests) {
+      throw new Error(`${roomType.name} menampung maksimal ${roomType.maxGuests} tamu. Silakan pilih tipe kamar lain.`);
+    }
     const nights = (Date.parse(`${checkout}T00:00:00Z`) - Date.parse(`${checkin}T00:00:00Z`)) / 86400000;
     const randomBytes = new Uint8Array(4);
     crypto.getRandomValues(randomBytes);
@@ -94,7 +98,7 @@ document.querySelector('#contact-form')?.addEventListener('submit', (event) => {
       booking_code: bookingCode,
       room_number: roomNumber,
       room_name: roomType.name,
-      guest_count: Number(String(data.get('tamu')).split(' ')[0].replace('+', '')),
+      guest_count: guestCount,
       rate_per_night: roomType.rate,
       nights,
       total_price: roomType.rate * nights,
