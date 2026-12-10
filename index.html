@@ -83,8 +83,8 @@
           </div>
         </div>
         <div class="hero-art">
-          <img src="foto/3-bedrooms-natural-villa-in-Ubud-3.jpg" alt="Villa tropis dengan tiga kamar tidur di Ubud">
-          <span class="art-caption">Sebuah ruang untuk bernapas</span>
+          <img src="foto/WINTOURY HOTEL.jpg" alt="Tampak hotel dan kolam pada malam hari">
+          <span class="art-caption">Selamat datang di Faktura</span>
         </div>
       </div>
       <div class="absolute bottom-0 left-0 h-2 w-full bg-gradient-to-r from-sage via-clay/40 to-forest/50"></div>
@@ -95,7 +95,8 @@
         <div><p class="eyebrow">Tentang Faktura</p><h2 class="section-title mt-4">Lebih dari sekadar tempat menginap.</h2></div>
         <p class="max-w-2xl text-base leading-8 text-ink/70">Faktura Hotel adalah tempat untuk beristirahat dengan nyaman dan menikmati suasana yang lebih tenang. Kami ingin setiap kunjungan terasa hangat dan berkesan.</p>
       </div>
-      <div class="mt-12 grid gap-4 sm:grid-cols-3">
+      <figure class="about-photo mt-12"><img src="foto/Very nice hotel in Bali.jpg" alt="Gerbang hotel di Bali yang dikelilingi bunga bougainvillea" loading="lazy"><figcaption>Suasana tropis menyambut setiap perjalanan.</figcaption></figure>
+      <div class="mt-8 grid gap-4 sm:grid-cols-3">
         <article class="value-card"><span class="value-number">01</span><h3>Ruang yang nyaman</h3><p>Tempat beristirahat dan melepas penat setelah beraktivitas.</p></article>
         <article class="value-card"><span class="value-number">02</span><h3>Layanan yang ramah</h3><p>Tim hotel siap membantu selama Anda menginap.</p></article>
         <article class="value-card"><span class="value-number">03</span><h3>Waktu yang berkualitas</h3><p>Nikmati waktu sendiri, bersama pasangan, atau bersama keluarga.</p></article>
@@ -107,7 +108,7 @@
         <div class="max-w-2xl"><p class="eyebrow">Fasilitas hotel</p><h2 class="section-title mt-4">Kenyamanan untuk menemani waktu menginap Anda.</h2></div>
         <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <article class="facility-card"><span class="facility-icon" aria-hidden="true">&#x1F6CF;</span><h3>Kamar nyaman</h3><p>Ruang istirahat yang nyaman untuk melepas penat.</p></article>
-          <article class="facility-card"><span class="facility-icon" aria-hidden="true">&#x223F;</span><h3>Kolam renang</h3><p>Tempat untuk berenang dan bersantai.</p></article>
+          <article class="facility-card facility-card-photo"><img src="foto/Rooftop Hotel Pools With Amazing Views.jpg" alt="Kolam renang rooftop dengan pemandangan kota" loading="lazy"><div><span class="facility-icon" aria-hidden="true">&#x223F;</span><h3>Kolam renang</h3><p>Tempat untuk berenang dan bersantai.</p></div></article>
           <article class="facility-card"><span class="facility-icon" aria-hidden="true">&#x2726;</span><h3>Restoran</h3><p>Nikmati hidangan bersama keluarga atau teman.</p></article>
           <article class="facility-card"><span class="facility-icon" aria-hidden="true">&#x260E;</span><h3>Bantuan tamu</h3><p>Hubungi tim hotel jika Anda memerlukan bantuan.</p></article>
         </div>
@@ -149,13 +150,14 @@
             <div class="form-field"><label for="email">Alamat email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required></div>
             <div class="form-field"><label for="checkin">Tanggal check-in</label><input id="checkin" name="checkin" type="date" required></div>
             <div class="form-field"><label for="checkout">Tanggal check-out</label><input id="checkout" name="checkout" type="date" required></div>
+            <div class="form-field sm:col-span-2"><label for="tipe-kamar">Tipe kamar</label><select id="tipe-kamar" name="tipe_kamar" required><option value="" selected disabled>Pilih tipe kamar</option><option value="deluxe">Deluxe Room — Rp800.000 / malam (maks. 2 tamu)</option><option value="suite">Suite Room — Rp1.200.000 / malam (maks. 3 tamu)</option><option value="family">Family Room — Rp1.500.000 / malam (maks. 5 tamu)</option></select></div>
             <div class="form-field sm:col-span-2"><label for="tamu">Jumlah tamu</label><select id="tamu" name="tamu" required><option value="" selected disabled>Pilih jumlah tamu</option><option>1 tamu</option><option>2 tamu</option><option>3 tamu</option><option>4 tamu</option><option>5 tamu</option></select></div>
-            <fieldset class="room-picker sm:col-span-2"><legend>Pilih nomor kamar <span>(1–40)</span></legend><input id="nomor-kamar" name="nomor_kamar" type="hidden" required><div class="room-number-grid" role="group" aria-label="Pilih satu nomor kamar dari 1 sampai 40">
+            <fieldset class="room-picker sm:col-span-2"><legend>Pilih nomor kamar <span id="room-range">(1–40)</span></legend><input id="nomor-kamar" name="nomor_kamar" type="hidden" required><div class="room-number-grid" role="group" aria-label="Pilih nomor kamar sesuai tipe kamar">
               <button type="button" class="room-number" data-room="1">1</button><button type="button" class="room-number" data-room="2">2</button><button type="button" class="room-number" data-room="3">3</button><button type="button" class="room-number" data-room="4">4</button><button type="button" class="room-number" data-room="5">5</button><button type="button" class="room-number" data-room="6">6</button><button type="button" class="room-number" data-room="7">7</button><button type="button" class="room-number" data-room="8">8</button><button type="button" class="room-number" data-room="9">9</button><button type="button" class="room-number" data-room="10">10</button>
               <button type="button" class="room-number" data-room="11">11</button><button type="button" class="room-number" data-room="12">12</button><button type="button" class="room-number" data-room="13">13</button><button type="button" class="room-number" data-room="14">14</button><button type="button" class="room-number" data-room="15">15</button><button type="button" class="room-number" data-room="16">16</button><button type="button" class="room-number" data-room="17">17</button><button type="button" class="room-number" data-room="18">18</button><button type="button" class="room-number" data-room="19">19</button><button type="button" class="room-number" data-room="20">20</button>
               <button type="button" class="room-number" data-room="21">21</button><button type="button" class="room-number" data-room="22">22</button><button type="button" class="room-number" data-room="23">23</button><button type="button" class="room-number" data-room="24">24</button><button type="button" class="room-number" data-room="25">25</button><button type="button" class="room-number" data-room="26">26</button><button type="button" class="room-number" data-room="27">27</button><button type="button" class="room-number" data-room="28">28</button><button type="button" class="room-number" data-room="29">29</button><button type="button" class="room-number" data-room="30">30</button>
               <button type="button" class="room-number" data-room="31">31</button><button type="button" class="room-number" data-room="32">32</button><button type="button" class="room-number" data-room="33">33</button><button type="button" class="room-number" data-room="34">34</button><button type="button" class="room-number" data-room="35">35</button><button type="button" class="room-number" data-room="36">36</button><button type="button" class="room-number" data-room="37">37</button><button type="button" class="room-number" data-room="38">38</button><button type="button" class="room-number" data-room="39">39</button><button type="button" class="room-number" data-room="40">40</button>
-            </div><p id="room-feedback" class="room-feedback" aria-live="polite">Belum ada kamar dipilih.</p></fieldset>
+            </div><p id="room-feedback" class="room-feedback" aria-live="polite">Pilih tipe kamar untuk melihat nomor kamar yang tersedia.</p></fieldset>
             <div class="form-field sm:col-span-2"><label for="pesan">Catatan tambahan</label><textarea id="pesan" name="body" rows="3" placeholder="Tulis permintaan khusus (opsional)"></textarea></div>
           </div>
           <button class="button button-submit mt-5" type="submit">Pesan Kamar</button>

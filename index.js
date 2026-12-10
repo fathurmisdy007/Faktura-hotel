@@ -3,9 +3,32 @@ const mobileMenu = document.querySelector('#menu-mobile');
 const roomButtons = document.querySelectorAll('.room-number');
 const roomInput = document.querySelector('#nomor-kamar');
 const roomFeedback = document.querySelector('#room-feedback');
+const roomTypeSelect = document.querySelector('#tipe-kamar');
+const roomRange = document.querySelector('#room-range');
+const roomRanges = {
+  deluxe: { first: 1, last: 20, label: 'Deluxe Room' },
+  suite: { first: 21, last: 30, label: 'Suite Room' },
+  family: { first: 31, last: 40, label: 'Family Room' }
+};
+
+roomTypeSelect?.addEventListener('change', () => {
+  const range = roomRanges[roomTypeSelect.value];
+  roomInput.value = '';
+  roomButtons.forEach((button) => {
+    const number = Number(button.dataset.room);
+    const available = range && number >= range.first && number <= range.last;
+    button.hidden = !available;
+    button.setAttribute('aria-pressed', 'false');
+  });
+  roomRange.textContent = range ? `(kamar ${range.first}–${range.last})` : '(1–40)';
+  roomFeedback.textContent = range
+    ? `Pilih nomor kamar untuk ${range.label}.`
+    : 'Pilih tipe kamar untuk melihat nomor kamar yang tersedia.';
+});
 
 roomButtons.forEach((button) => {
   button.setAttribute('aria-pressed', 'false');
+  button.hidden = !roomTypeSelect?.value;
   button.addEventListener('click', () => {
     roomButtons.forEach((roomButton) => roomButton.setAttribute('aria-pressed', String(roomButton === button)));
     roomInput.value = button.dataset.room;
@@ -73,11 +96,14 @@ document.querySelector('#contact-form')?.addEventListener('submit', (event) => {
     );
     if (occupied) throw new Error('Kamar tersebut sudah dipesan pada tanggal yang dipilih. Silakan pilih kamar atau tanggal lain.');
 
-    const roomType = roomNumber <= 20
-      ? { name: 'Deluxe Room', rate: 800000, maxGuests: 2 }
-      : roomNumber <= 30
-        ? { name: 'Suite Room', rate: 1200000, maxGuests: 3 }
-        : { name: 'Family Room', rate: 1500000, maxGuests: 5 };
+    const roomType = {
+      deluxe: { name: 'Deluxe Room', rate: 800000, maxGuests: 2, first: 1, last: 20 },
+      suite: { name: 'Suite Room', rate: 1200000, maxGuests: 3, first: 21, last: 30 },
+      family: { name: 'Family Room', rate: 1500000, maxGuests: 5, first: 31, last: 40 }
+    }[data.get('tipe_kamar')];
+    if (!roomType || roomNumber < roomType.first || roomNumber > roomType.last) {
+      throw new Error('Silakan pilih tipe kamar dan nomor kamar yang sesuai.');
+    }
     const guestCount = Number(String(data.get('tamu')).split(' ')[0]);
     if (guestCount > roomType.maxGuests) {
       throw new Error(`${roomType.name} menampung maksimal ${roomType.maxGuests} tamu. Silakan pilih tipe kamar lain.`);
@@ -97,6 +123,7 @@ document.querySelector('#contact-form')?.addEventListener('submit', (event) => {
       ...Object.fromEntries(data),
       booking_code: bookingCode,
       room_number: roomNumber,
+      tipe_kamar: roomType.name,
       room_name: roomType.name,
       guest_count: guestCount,
       rate_per_night: roomType.rate,
