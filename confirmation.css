@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  font-family: 'DM Sans', sans-serif;
+  color: #18352f;
+  background: #f7f7f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; background: radial-gradient(ellipse at 50% 0%, #e9f0e7 0, transparent 42%), #f7f7f2; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+.confirmation-shell { width: min(100% - 2rem, 760px); margin: 0 auto; padding: 2rem 0 1.5rem; }
+.brand { display: inline-flex; align-items: center; gap: .75rem; font-size: .9rem; font-weight: 700; letter-spacing: .18em; }
+.brand-mark { display: grid; width: 2.8rem; height: 2.8rem; place-items: center; border-radius: 50%; background: #28584b; color: white; }
+.brand small { display: block; margin-top: .25rem; color: #61766b; font-size: .58rem; font-weight: 500; letter-spacing: .2em; }
+.confirmation-card { margin: 2rem 0 1.5rem; border: 1px solid rgb(24 53 47 / .1); border-radius: 1.5rem; background: white; padding: clamp(1.25rem, 5vw, 3rem); box-shadow: 0 24px 70px rgb(24 53 47 / .1); }
+.success-header { text-align: center; }
+.success-icon { display: grid; width: 5rem; height: 5rem; margin: 0 auto 1.25rem; place-items: center; border-radius: 50%; background: #e7f3e8; color: #21864d; font-size: 2.5rem; font-weight: 700; box-shadow: 0 0 0 .6rem #f3f8f2; }
+h1 { margin: 0 auto; max-width: 34rem; font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.15; }
+.success-copy { max-width: 34rem; margin: 1rem auto 0; color: #64756c; font-size: .95rem; line-height: 1.7; }
+.booking-code { margin: 1.75rem 0 0; border: 1px dashed #b4c9b6; border-radius: .9rem; background: #f6faf5; padding: 1rem; }
+.booking-code span, .detail-label { display: block; color: #6d7d73; font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.booking-code strong { display: block; margin-top: .35rem; color: #28584b; font-size: 1.2rem; letter-spacing: .08em; overflow-wrap: anywhere; }
+.details { margin: 1.5rem 0 0; border-top: 1px solid #e8ede8; }
+.detail-row { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #e8ede8; padding: 1rem 0; }
+.detail-label { letter-spacing: .04em; text-transform: none; font-size: .82rem; font-weight: 500; }
+.detail-value { text-align: right; font-size: .9rem; font-weight: 600; }
+.detail-total { color: #28584b; font-size: 1.05rem; }
+.status-pill { display: inline-block; border-radius: 999px; background: #e7f3e8; padding: .42rem .75rem; color: #217244; font-size: .8rem; font-weight: 700; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.75rem; }
+.action { display: inline-flex; min-height: 2.9rem; align-items: center; justify-content: center; border: 1px solid #d2ded3; border-radius: 999px; background: white; padding: .75rem 1.1rem; color: #28584b; font-size: .85rem; font-weight: 700; cursor: pointer; transition: background .2s ease, transform .2s ease; }
+.action:hover { transform: translateY(-2px); background: #f4f8f3; }
+.action-primary { border-color: #28584b; background: #28584b; color: white; }
+.action-primary:hover { background: #18352f; }
+.error-title { color: #8b3b2b; }
+.loading-message, .error-message { margin: 2rem 0; color: #64756c; text-align: center; line-height: 1.7; }
+footer { color: #738078; font-size: .68rem; letter-spacing: .12em; text-align: center; }
+footer span { padding: 0 .45rem; color: #c88762; }
+@media (max-width: 520px) {
+  .confirmation-shell { width: min(100% - 1.25rem, 760px); padding-top: 1.25rem; }
+  .confirmation-card { margin-top: 1.25rem; border-radius: 1.1rem; }
+  .detail-row { align-items: flex-start; }
+  .actions { flex-direction: column; }
+  .action { width: 100%; }
+}
+@media print {
+  :root, body { background: white; }
+  .confirmation-shell { width: 100%; padding: 0; }
+  .brand, footer, .actions { display: none !important; }
+  .confirmation-card { margin: 0; border: 0; box-shadow: none; padding: 0; }
+  .booking-code, .detail-row { break-inside: avoid; }
+}

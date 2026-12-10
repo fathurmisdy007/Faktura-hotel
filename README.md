@@ -47,10 +47,10 @@ Website ini dikembangkan menggunakan HTML, CSS, dan JavaScript tanpa menggunakan
 
 ```text
 Faktura-hotel/
-├── index.html       # Struktur utama halaman
-├── index.css        # Styling dan desain website
-├── index.js         # Interaktivitas website
-└── README.md        # Dokumentasi proyek
+أ¢â€‌إ“أ¢â€‌â‚¬أ¢â€‌â‚¬ index.html       # Struktur utama halaman
+أ¢â€‌إ“أ¢â€‌â‚¬أ¢â€‌â‚¬ index.css        # Styling dan desain website
+أ¢â€‌إ“أ¢â€‌â‚¬أ¢â€‌â‚¬ index.js         # Interaktivitas website
+أ¢â€‌â€‌أ¢â€‌â‚¬أ¢â€‌â‚¬ README.md        # Dokumentasi proyek
 ```
 
 ## Cara Menjalankan Proyek
@@ -137,6 +137,11 @@ Website ini berfokus pada landing page hotel dan belum mencakup sistem reservasi
 
 [Faktura Hotel - GitHub](https://github.com/fathurmisdy007/Faktura-hotel)
 
+## Menjalankan fitur pemesanan
+
+Jalankan `index.html` melalui Live Server atau server statis lokal, lalu buka website pada browser. Saat formulir berhasil disimpan di penyimpanan browser, pengguna langsung diarahkan ke halaman konfirmasi. Data dan pemeriksaan ketersediaan berlaku pada browser dan perangkat yang sama; fitur ini tidak memakai server atau database bersama.
+
+Tarif contoh per malam diatur pada `index.js`: kamar 1-20 Deluxe Room (Rp800.000), 21-30 Suite Room (Rp1.200.000), dan 31-40 Family Room (Rp1.500.000).
 ---
 
 <div align="center">
