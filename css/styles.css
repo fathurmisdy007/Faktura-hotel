@@ -1,0 +1,362 @@
+/* ==========================================================================
+   Faktura Hotel — Custom Editorial Styles & Interactive Animations
+   ========================================================================== */
+
+:root {
+  --color-ivory: #F5F3EA;
+  --color-cream: #EAE5D6;
+  --color-forest: #24382D;
+  --color-olive: #68735A;
+  --color-gold: #B6A17A;
+  --color-charcoal: #181818;
+  --color-white: #FFFFFF;
+}
+
+/* Sticky Navbar States */
+.site-header {
+  transition: background-color 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.4s ease,
+              box-shadow 0.4s ease,
+              color 0.3s ease;
+}
+
+.site-header.is-transparent {
+  background-color: rgba(24, 24, 24, 0.18);
+  border-color: rgba(245, 243, 234, 0.14);
+  color: #F5F3EA;
+  backdrop-filter: blur(6px);
+}
+
+.site-header.is-transparent .nav-brand-sub {
+  color: rgba(245, 243, 234, 0.72);
+}
+
+.site-header.is-transparent .nav-cta {
+  border-color: rgba(245, 243, 234, 0.55);
+  background-color: rgba(245, 243, 234, 0.12);
+  color: #F5F3EA;
+}
+
+.site-header.is-transparent .nav-cta:hover {
+  background-color: #F5F3EA;
+  color: #181818;
+}
+
+.site-header.is-transparent .mobile-menu-btn {
+  border-color: rgba(245, 243, 234, 0.35);
+  color: #F5F3EA;
+}
+
+.site-header.is-scrolled,
+.site-header.is-solid {
+  background-color: rgba(245, 243, 234, 0.95);
+  border-color: rgba(24, 24, 24, 0.1);
+  color: #181818;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px rgba(24, 24, 24, 0.05);
+}
+
+.site-header.is-scrolled .nav-brand-sub,
+.site-header.is-solid .nav-brand-sub {
+  color: rgba(24, 24, 24, 0.6);
+}
+
+.site-header.is-scrolled .nav-cta,
+.site-header.is-solid .nav-cta {
+  border-color: #24382D;
+  background-color: #24382D;
+  color: #F5F3EA;
+}
+
+.site-header.is-scrolled .nav-cta:hover,
+.site-header.is-solid .nav-cta:hover {
+  background-color: #181818;
+  border-color: #181818;
+}
+
+/* Accessible Focus Indicator */
+:is(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid #B6A17A;
+  outline-offset: 2px;
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  max-height: calc(100dvh - 73px);
+  overflow-y: auto;
+  transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mobile-drawer[hidden] {
+  display: none;
+}
+
+/* Hero Editorial Vignette & Parallax Frame */
+.hero-vignette {
+  background: linear-gradient(
+    to bottom,
+    rgba(24, 24, 24, 0.52) 0%,
+    rgba(24, 24, 24, 0.28) 45%,
+    rgba(24, 24, 24, 0.68) 100%
+  );
+}
+
+.hero-scroll-line {
+  animation: heroScrollLine 2.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+@keyframes heroScrollLine {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+/* Parallax Image Containment (tanpa CSS transition agar GSAP scrub halus 60fps)
+   Catatan: jangan set position: relative di sini agar tidak menimpa utility .absolute */
+.parallax-frame {
+  overflow: hidden;
+}
+
+.facility-media-frame {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+html[data-motion-override="full"] #hero-parallax-stage [data-parallax-layer="bg"] {
+  will-change: transform;
+}
+
+/* Horizontal Scroll Section (Desktop Pinned / Mobile Scroll Snap) */
+.horizontal-viewport {
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.horizontal-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.horizontal-panel {
+  scroll-snap-align: start;
+}
+
+.horizontal-mobile-controls {
+  display: flex;
+}
+
+@media (min-width: 900px) and (min-height: 620px) {
+  .horizontal-section-pinned {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .horizontal-viewport {
+    overflow: hidden;
+    scroll-snap-type: none;
+  }
+
+  .horizontal-track {
+    flex-wrap: nowrap;
+    width: max-content;
+    will-change: transform;
+  }
+
+  .horizontal-mobile-controls {
+    display: none;
+  }
+}
+
+/* Scroll Pinning Storytelling Step Cards (tanpa transition transform agar tidak bentrok dengan GSAP) */
+.story-step-card {
+  transition: border-color 0.35s ease, background-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.story-step-card[data-active="true"] {
+  border-color: rgba(182, 161, 122, 0.85);
+  background-color: rgba(24, 24, 24, 0.72);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+}
+
+/* Active Facility Sidebar Nav Link */
+[data-facility-nav].is-active {
+  color: #24382D;
+  font-weight: 600;
+}
+
+/* Smooth Numbered Accordion */
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.accordion-item[data-open="true"] .accordion-panel {
+  grid-template-rows: 1fr;
+}
+
+.accordion-panel-inner {
+  overflow: hidden;
+}
+
+.accordion-icon {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.accordion-item:hover .accordion-icon {
+  border-color: #24382D;
+}
+
+.accordion-item[data-open="true"] .accordion-icon {
+  transform: rotate(45deg);
+  background-color: #24382D;
+  border-color: #24382D;
+  color: #F5F3EA;
+}
+
+/* Facility Image Crossfade */
+.facility-visual-stage img {
+  transition: opacity 0.45s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Room Card Hover Microinteraction (tidak menimpa transform reveal milik GSAP) */
+.room-editorial-card {
+  transition: box-shadow 0.4s ease, border-color 0.3s ease;
+}
+
+.room-editorial-card:hover {
+  border-color: rgba(182, 161, 122, 0.65);
+  box-shadow: 0 24px 55px rgba(24, 24, 24, 0.09);
+}
+
+.room-editorial-card img {
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.room-editorial-card:hover img {
+  transform: scale(1.045);
+}
+
+/* Microinteraction: ikon panah pada tombol & link */
+.btn-primary svg,
+.btn-gold svg,
+.btn-outline svg,
+.btn-outline-light svg {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-primary:hover svg,
+.btn-gold:hover svg,
+.btn-outline:hover svg,
+.btn-outline-light:hover svg {
+  transform: translateX(3px);
+}
+
+/* Room Number Grid Picker (Kontak Simulation) */
+.room-number-btn {
+  min-height: 2.75rem;
+  border: 1px solid rgba(24, 24, 24, 0.16);
+  border-radius: 0.65rem;
+  background-color: #FFFFFF;
+  color: #181818;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.room-number-btn[hidden] {
+  display: none;
+}
+
+.room-number-btn:hover {
+  border-color: #24382D;
+  transform: translateY(-1px);
+}
+
+.room-number-btn[aria-pressed="true"] {
+  border-color: #24382D;
+  background-color: #24382D;
+  color: #F5F3EA;
+}
+
+/* Carousel Slide Transition */
+.carousel-slide {
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Dialog / Modal Backdrop */
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-backdrop {
+  animation: modalFadeIn 0.25s ease forwards;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Scroll-to-Top Floating Button */
+.scroll-top-btn {
+  transition: opacity 0.3s ease, transform 0.3s ease, background-color 0.25s ease;
+}
+
+.scroll-top-btn.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+}
+
+/* Print Styling for Confirmation Summary */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: #FFFFFF !important;
+    color: #181818 !important;
+  }
+}
+
+/* Accessibility: Reduced Motion (dinonaktifkan sementara bila html[data-motion-override="full"]) */
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-motion-override="full"]) *,
+  html:not([data-motion-override="full"]) *::before,
+  html:not([data-motion-override="full"]) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Floating Motion Mode Pill */
+.motion-toggle-pill {
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, opacity 0.25s ease;
+}
+
+.motion-toggle-pill:hover {
+  transform: translateY(-2px);
+}

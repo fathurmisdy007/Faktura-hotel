@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo Faktura Hotel">
+  <rect width="64" height="64" rx="16" fill="#24382D"/>
+  <rect x="6" y="6" width="52" height="52" rx="12" fill="none" stroke="#B6A17A" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M23 18h20v4.2H28.2v8.4h12.2v4.1H28.2V46H23V18z" fill="#F5F3EA"/>
+  <circle cx="44" cy="43.5" r="2.2" fill="#B6A17A"/>
+</svg>

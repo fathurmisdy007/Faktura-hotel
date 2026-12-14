@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F5F3EA;
+    color: #181818;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #24382D;
+    color: #F5F3EA;
+  }
+}
+
+@layer components {
+  .skip-link {
+    @apply fixed left-4 -top-20 z-[100] rounded-full bg-forest px-5 py-3 text-xs font-medium tracking-wider text-ivory shadow-editorial transition-all duration-200 focus:top-4 focus:outline-none focus:ring-2 focus:ring-gold;
+  }
+
+  .eyebrow-label {
+    @apply inline-flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.22em] text-olive;
+  }
+
+  .eyebrow-label::before {
+    content: '';
+    @apply inline-block h-[1px] w-7 bg-gold;
+  }
+
+  .eyebrow-label-light {
+    @apply inline-flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.22em] text-gold;
+  }
+
+  .eyebrow-label-light::before {
+    content: '';
+    @apply inline-block h-[1px] w-7 bg-gold;
+  }
+
+  .editorial-heading {
+    @apply font-serif font-normal tracking-[-0.02em] leading-[1.08] text-charcoal;
+  }
+
+  .script-accent {
+    @apply font-script font-normal inline-block leading-[0.85] text-gold;
+    font-size: 1.28em;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-full bg-forest px-7 py-3 text-xs font-medium uppercase tracking-[0.16em] text-ivory transition-all duration-300 hover:bg-charcoal hover:-translate-y-0.5 hover:shadow-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ivory;
+  }
+
+  .btn-gold {
+    @apply inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-full bg-gold px-7 py-3 text-xs font-medium uppercase tracking-[0.16em] text-charcoal transition-all duration-300 hover:bg-ivory hover:-translate-y-0.5 hover:shadow-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-forest;
+  }
+
+  .btn-outline {
+    @apply inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-full border border-charcoal/25 bg-transparent px-7 py-3 text-xs font-medium uppercase tracking-[0.16em] text-charcoal transition-all duration-300 hover:border-forest hover:bg-forest hover:text-ivory hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ivory;
+  }
+
+  .btn-outline-light {
+    @apply inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-full border border-ivory/40 bg-transparent px-7 py-3 text-xs font-medium uppercase tracking-[0.16em] text-ivory transition-all duration-300 hover:border-gold hover:bg-gold hover:text-charcoal hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold;
+  }
+
+  .nav-link {
+    @apply relative py-1 text-xs font-medium uppercase tracking-[0.16em] transition-colors duration-300;
+  }
+
+  .nav-link::after {
+    content: '';
+    @apply absolute bottom-0 left-0 h-[1px] w-full origin-right scale-x-0 bg-gold transition-transform duration-300;
+  }
+
+  .nav-link:hover::after,
+  .nav-link[aria-current="page"]::after {
+    @apply origin-left scale-x-100;
+  }
+
+  .form-input {
+    @apply w-full rounded-xl border border-charcoal/15 bg-white px-4 py-3 text-sm text-charcoal placeholder:text-charcoal/40 transition-colors duration-200 focus:border-forest focus:outline-none focus:ring-2 focus:ring-gold/40;
+  }
+
+  .form-label {
+    @apply block text-[11px] font-medium uppercase tracking-[0.16em] text-charcoal/75 mb-2;
+  }
+}

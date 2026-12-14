@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak &amp; Reservasi | Faktura Hotel — Simulasi Menginap</title>
+  <meta name="description" content="Formulir simulasi reservasi frontend, pilihan nomor unit ilustratif, estimasi tarif menginap, informasi lokasi fiktif, dan FAQ Faktura Hotel.">
+  <meta name="theme-color" content="#24382D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kontak &amp; Reservasi | Faktura Hotel">
+  <meta property="og:description" content="Susun simulasi rencana menginap Anda dan pelajari informasi kontak ilustratif Faktura Hotel.">
+  <meta property="og:image" content="./assets/images/hero-ubud-resort.webp">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="./assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tailwind.css">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="bg-ivory font-sans text-charcoal antialiased">
+  <a href="#konten-utama" class="skip-link">Lewati ke konten utama</a>
+
+  <header id="site-header" class="site-header is-solid sticky inset-x-0 top-0 z-50 border-b">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-10" aria-label="Navigasi utama">
+      <a href="index.html" class="flex items-center gap-3 group" aria-label="Faktura Hotel, kembali ke Beranda">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full bg-ivory/95 p-1.5 shadow-sm ring-1 ring-gold/35 transition-transform duration-300 group-hover:scale-105">
+          <img src="./assets/icons/brand-logo.webp" alt="Logo Faktura Hotel" width="32" height="32" class="h-full w-full object-contain">
+        </span>
+        <span class="leading-none">
+          <span class="block font-serif text-lg font-medium tracking-[0.18em]">FAKTURA</span>
+          <span class="nav-brand-sub mt-1 block text-[9px] font-medium uppercase tracking-[0.28em]">Hotel &amp; Sanctuary</span>
+        </span>
+      </a>
+
+      <div class="hidden items-center gap-7 lg:flex">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="tentang.html" class="nav-link">Tentang Kami</a>
+        <a href="kamar.html" class="nav-link">Kamar &amp; Suite</a>
+        <a href="fasilitas.html" class="nav-link">Fasilitas</a>
+        <a href="galeri.html" class="nav-link">Galeri</a>
+        <a href="kontak.html" class="nav-link" aria-current="page">Kontak</a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="#formulir-reservasi" class="nav-cta hidden min-h-[42px] items-center gap-2 rounded-full border px-5 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-all duration-300 sm:inline-flex">
+          <span>Simulasi</span>
+          <i data-lucide="arrow-down" class="h-3.5 w-3.5" aria-hidden="true"></i>
+        </a>
+        <button id="mobile-menu-toggle" type="button" class="mobile-menu-btn inline-flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/25 lg:hidden" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi">
+          <i data-lucide="menu" class="h-5 w-5" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-drawer" class="mobile-drawer border-t border-charcoal/10 bg-ivory text-charcoal lg:hidden" hidden>
+      <div class="mx-auto flex max-w-7xl flex-col gap-1 px-5 py-6">
+        <a href="index.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Beranda</a>
+        <a href="tentang.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Tentang Kami</a>
+        <a href="kamar.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Kamar &amp; Suite</a>
+        <a href="fasilitas.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Fasilitas</a>
+        <a href="galeri.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Galeri</a>
+        <a href="kontak.html" class="rounded-xl bg-cream/70 px-4 py-3 text-sm font-medium text-forest" aria-current="page">Kontak &amp; Reservasi</a>
+        <div class="mt-4 pt-4 border-t border-charcoal/10">
+          <a href="#formulir-reservasi" class="btn-primary w-full">Simulasi Reservasi</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="pt-16 pb-12 lg:pt-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-10">
+        <div class="max-w-3xl hero-reveal">
+          <p class="eyebrow-label">Kontak &amp; Simulasi Reservasi</p>
+          <h1 class="editorial-heading mt-4 text-4xl sm:text-6xl">
+            Susun Rencana Menginap <span class="script-accent text-forest">Anda.</span>
+          </h1>
+          <p class="mt-4 text-base leading-relaxed text-charcoal/75">
+            Gunakan formulir di bawah untuk mencoba simulasi pemilihan kamar, nomor unit ilustratif, tanggal menginap, dan perkiraan tarif. Seluruh proses berjalan secara statis di browser tanpa transaksi nyata.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="formulir-reservasi" class="pb-20 lg:pb-28">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-start lg:px-10">
+        <!-- Reservation Simulation Form -->
+        <div class="reveal-text rounded-2xl border border-charcoal/10 bg-white p-6 shadow-editorial sm:p-9">
+          <div class="border-b border-charcoal/10 pb-5">
+            <span class="inline-flex items-center gap-2 rounded-full bg-ivory px-3.5 py-1 text-[11px] font-medium uppercase tracking-[0.16em] text-forest">
+              Mode Simulasi Frontend
+            </span>
+            <h2 class="mt-3 font-serif text-3xl text-charcoal">Formulir Simulasi Menginap</h2>
+          </div>
+
+          <form id="reservation-form" class="mt-6 space-y-5" aria-label="Formulir simulasi reservasi Faktura Hotel">
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="sim-nama" class="form-label">Nama Lengkap</label>
+                <input id="sim-nama" name="nama" type="text" autocomplete="name" placeholder="Nama lengkap Anda" required class="form-input">
+              </div>
+              <div>
+                <label for="sim-email" class="form-label">Alamat Email</label>
+                <input id="sim-email" name="email" type="email" autocomplete="email" placeholder="nama@email.example" required class="form-input">
+              </div>
+              <div class="min-w-0">
+                <label for="sim-checkin" class="form-label">Tanggal Check-in</label>
+                <input id="sim-checkin" name="checkin" type="date" required class="form-input">
+              </div>
+              <div class="min-w-0">
+                <label for="sim-checkout" class="form-label">Tanggal Check-out</label>
+                <input id="sim-checkout" name="checkout" type="date" required class="form-input">
+              </div>
+              <div>
+                <label for="sim-kamar" class="form-label">Pilihan Kamar / Vila</label>
+                <select id="sim-kamar" name="kamar" required class="form-input">
+                  <option value="" disabled selected>Pilih tipe ruang</option>
+                  <option value="deluxe-garden-room">Deluxe Garden Room — Rp800.000/malam (maks. 2)</option>
+                  <option value="canopy-heritage-suite">Canopy Heritage Suite — Rp1.200.000/malam (maks. 3)</option>
+                  <option value="family-sanctuary-villa">Family Sanctuary Villa — Rp1.500.000/malam (maks. 5)</option>
+                  <option value="pavilion-terrace-suite">Pavilion Terrace Suite — Rp1.950.000/malam (maks. 3)</option>
+                  <option value="private-pool-villa">Private Pool Villa — Rp2.850.000/malam (maks. 4)</option>
+                  <option value="faktura-residence-villa">Faktura Residence Villa — Rp4.200.000/malam (maks. 6)</option>
+                </select>
+              </div>
+              <div>
+                <label for="sim-tamu" class="form-label">Jumlah Tamu</label>
+                <select id="sim-tamu" name="tamu" required class="form-input">
+                  <option value="1">1 Tamu</option>
+                  <option value="2" selected>2 Tamu</option>
+                  <option value="3">3 Tamu</option>
+                  <option value="4">4 Tamu</option>
+                  <option value="5">5 Tamu</option>
+                  <option value="6">6 Tamu</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Interactive Room Unit Number Picker -->
+            <fieldset class="rounded-xl border border-charcoal/10 bg-ivory/70 p-4">
+              <legend class="px-1 text-xs font-semibold uppercase tracking-[0.15em] text-charcoal">
+                Pilih Nomor Unit Ilustratif <span id="sim-room-range" class="font-normal text-olive"></span>
+              </legend>
+              <input id="sim-nomor-kamar" name="nomor_kamar" type="hidden" required>
+              <div id="sim-room-grid" class="mt-3 grid grid-cols-4 gap-2 min-[380px]:grid-cols-5 sm:grid-cols-10" role="group" aria-label="Daftar nomor unit ilustratif"></div>
+              <p id="sim-room-feedback" class="mt-3 text-xs text-charcoal/70" aria-live="polite"></p>
+            </fieldset>
+
+            <div>
+              <label for="sim-catatan" class="form-label">Catatan Permintaan (Opsional)</label>
+              <textarea id="sim-catatan" name="catatan" rows="3" placeholder="Contoh: preferensi bantal, waktu kedatangan sore, atau catatan perjalanan..." class="form-input resize-y"></textarea>
+            </div>
+
+            <!-- Live Illustrative Estimator -->
+            <div id="sim-estimate" class="rounded-xl border border-gold/40 bg-ivory p-4"></div>
+
+            <button type="submit" class="btn-primary w-full">
+              <span>Buat Ringkasan Simulasi</span>
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
+            </button>
+
+            <p id="sim-form-feedback" class="text-sm font-medium text-forest" role="status" aria-live="polite"></p>
+            <p class="text-xs leading-relaxed text-charcoal/60">
+              Catatan: Website ini tidak melakukan pemesanan hotel nyata atau pemrosesan pembayaran. Data simulasi hanya disimpan secara lokal di browser Anda (<code class="text-forest">localStorage</code>).
+            </p>
+          </form>
+        </div>
+
+        <!-- Illustrative Contact Info & FAQ -->
+        <div class="space-y-8">
+          <aside class="rounded-2xl bg-forest p-7 text-ivory sm:p-9 shadow-card">
+            <p class="eyebrow-label-light">Lokasi Fiktif &amp; Kontak Ilustratif</p>
+            <h2 class="mt-3 font-serif text-3xl text-ivory">Faktura Hotel Ubud</h2>
+            <p class="mt-3 text-sm leading-relaxed text-ivory/80">
+              Alamat dan kanal komunikasi di bawah ini merupakan data ilustratif untuk keperluan tugas kelompok mata kuliah Literasi Digital.
+            </p>
+
+            <ul class="mt-6 space-y-4 border-t border-ivory/15 pt-6 text-sm">
+              <li class="flex items-start gap-3">
+                <i data-lucide="map-pin" class="mt-0.5 h-5 w-5 shrink-0 text-gold" aria-hidden="true"></i>
+                <span>Jl. Raya Kedewatan No. 88 (Ilustratif), Ubud, Gianyar, Bali 80571</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="phone" class="mt-0.5 h-5 w-5 shrink-0 text-gold" aria-hidden="true"></i>
+                <span>+62 361 000 0198 (Nomor Ilustratif)</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="mail" class="mt-0.5 h-5 w-5 shrink-0 text-gold" aria-hidden="true"></i>
+                <span>reservasi@fakturabali.example</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="clock" class="mt-0.5 h-5 w-5 shrink-0 text-gold" aria-hidden="true"></i>
+                <span>Waktu Ilustratif: Check-in 14.00 WITA &bull; Check-out 12.00 WITA</span>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- FAQ Accordion -->
+          <div class="rounded-2xl border border-charcoal/10 bg-white p-7 sm:p-8 shadow-card">
+            <h2 class="font-serif text-2xl text-charcoal">Pertanyaan Umum</h2>
+            <div class="mt-5 divide-y divide-charcoal/10 border-t border-charcoal/10">
+              <article class="faq-accordion-item py-4" data-open="true">
+                <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 text-left text-sm font-semibold text-charcoal" aria-expanded="true">
+                  <span>Apakah formulir ini memesan kamar sungguhan?</span>
+                  <i data-lucide="plus" class="h-4 w-4 shrink-0 text-forest" aria-hidden="true"></i>
+                </button>
+                <div class="accordion-panel">
+                  <div class="accordion-panel-inner">
+                    <p class="mt-2.5 text-xs leading-relaxed text-charcoal/70">
+                      Tidak. Faktura Hotel adalah proyek profil hotel fiktif statis. Formulir hanya mensimulasikan pemilihan tanggal, kamar, dan estimasi tarif di sisi frontend browser Anda.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="faq-accordion-item py-4" data-open="false">
+                <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 text-left text-sm font-semibold text-charcoal" aria-expanded="false">
+                  <span>Bagaimana cara perhitungan tarif bekerja?</span>
+                  <i data-lucide="plus" class="h-4 w-4 shrink-0 text-forest" aria-hidden="true"></i>
+                </button>
+                <div class="accordion-panel">
+                  <div class="accordion-panel-inner">
+                    <p class="mt-2.5 text-xs leading-relaxed text-charcoal/70">
+                      Sistem mengalikan tarif ilustratif per malam dari tipe kamar yang dipilih dengan jumlah malam antara tanggal check-in dan check-out.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="faq-accordion-item py-4" data-open="false">
+                <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 text-left text-sm font-semibold text-charcoal" aria-expanded="false">
+                  <span>Di mana data ringkasan simulasi disimpan?</span>
+                  <i data-lucide="plus" class="h-4 w-4 shrink-0 text-forest" aria-hidden="true"></i>
+                </button>
+                <div class="accordion-panel">
+                  <div class="accordion-panel-inner">
+                    <p class="mt-2.5 text-xs leading-relaxed text-charcoal/70">
+                      Draf ringkasan disimpan sementara pada <code class="text-forest">localStorage</code> di perangkat Anda sendiri sehingga tidak dikirim ke server atau pihak ketiga mana pun.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-charcoal text-ivory pt-16 pb-10">
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+      <div class="grid gap-10 border-b border-ivory/15 pb-12 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-ivory p-1.5 shadow-sm">
+              <img src="./assets/icons/brand-logo.webp" alt="Logo Faktura Hotel" width="32" height="32" class="h-full w-full object-contain">
+            </span>
+            <span class="font-serif text-xl tracking-[0.18em]">FAKTURA HOTEL</span>
+          </a>
+          <p class="mt-4 text-sm leading-relaxed text-ivory/70">Konsep sanctuary tropis kontemporer Nusantara yang mengedepankan ketenangan ruang dan keramahan Indonesia.</p>
+        </div>
+        <div>
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Navigasi Halaman</h2>
+          <ul class="mt-4 space-y-2.5 text-sm text-ivory/75">
+            <li><a href="index.html" class="hover:text-gold transition-colors">Beranda</a></li>
+            <li><a href="tentang.html" class="hover:text-gold transition-colors">Tentang Kami</a></li>
+            <li><a href="kamar.html" class="hover:text-gold transition-colors">Kamar &amp; Suite</a></li>
+            <li><a href="fasilitas.html" class="hover:text-gold transition-colors">Fasilitas</a></li>
+            <li><a href="galeri.html" class="hover:text-gold transition-colors">Galeri</a></li>
+            <li><a href="kontak.html" class="hover:text-gold transition-colors">Kontak &amp; Reservasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Lokasi &amp; Kontak Ilustratif</h2>
+          <ul class="mt-4 space-y-2.5 text-sm text-ivory/75">
+            <li>Jl. Raya Kedewatan No. 88 (Lokasi Fiktif)</li>
+            <li>Ubud, Gianyar, Bali 80571, Indonesia</li>
+            <li>Telp: +62 361 000 0198 (Ilustratif)</li>
+            <li>Email: reservasi@fakturabali.example</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Identitas Proyek Akademik</h2>
+          <p class="mt-4 text-sm font-medium text-ivory">Dibuat untuk tugas mata kuliah Literasi Digital.</p>
+          <p class="mt-2 text-xs leading-relaxed text-ivory/65">Dikembangkan oleh Kelompok Pengembang Faktura Hotel.</p>
+          <a href="docs/ASSET_SOURCES.md" class="mt-3 inline-flex items-center gap-1.5 text-xs text-gold underline underline-offset-4 hover:text-ivory">
+            <span>Dokumentasi Sumber Aset</span>
+            <i data-lucide="external-link" class="h-3.5 w-3.5" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+      <div class="mt-8 flex flex-col gap-4 text-xs text-ivory/55 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; <span data-current-year>2026</span> Faktura Hotel &mdash; Proyek Website Profil Hotel Fiktif.</p>
+        <p>Dibuat untuk tugas mata kuliah Literasi Digital.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top-btn" type="button" class="scroll-top-btn is-hidden fixed bottom-6 right-6 z-40 inline-flex h-12 w-12 items-center justify-center rounded-full bg-forest text-ivory shadow-editorial hover:bg-charcoal" aria-label="Kembali ke atas halaman">
+    <i data-lucide="arrow-up" class="h-5 w-5" aria-hidden="true"></i>
+  </button>
+
+  <script src="./js/vendor/gsap.min.js" defer></script>
+  <script src="./js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="./js/vendor/lucide.min.js" defer></script>
+  <script src="./js/bundle.js" defer></script>
+</body>
+</html>

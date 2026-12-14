@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fasilitas | Faktura Hotel — Kuliner, Kolam, Spa &amp; Eksplorasi</title>
+  <meta name="description" content="Nikmati fasilitas Restoran & Kuliner Nusantara, Kolam Renang & Relaksasi, Spa & Wellness, serta Kurasi Eksplorasi Destinasi di Faktura Hotel.">
+  <meta name="theme-color" content="#24382D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fasilitas | Faktura Hotel">
+  <meta property="og:description" content="Fasilitas relaksasi dan pengalaman perjalanan Nusantara di Faktura Hotel.">
+  <meta property="og:image" content="./assets/images/facility-dining-nusantara.webp">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="./assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tailwind.css">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="bg-ivory font-sans text-charcoal antialiased">
+  <a href="#konten-utama" class="skip-link">Lewati ke konten utama</a>
+
+  <header id="site-header" class="site-header is-solid sticky inset-x-0 top-0 z-50 border-b">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-10" aria-label="Navigasi utama">
+      <a href="index.html" class="flex items-center gap-3 group" aria-label="Faktura Hotel, kembali ke Beranda">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full bg-ivory/95 p-1.5 shadow-sm ring-1 ring-gold/35 transition-transform duration-300 group-hover:scale-105">
+          <img src="./assets/icons/brand-logo.webp" alt="Logo Faktura Hotel" width="32" height="32" class="h-full w-full object-contain">
+        </span>
+        <span class="leading-none">
+          <span class="block font-serif text-lg font-medium tracking-[0.18em]">FAKTURA</span>
+          <span class="nav-brand-sub mt-1 block text-[9px] font-medium uppercase tracking-[0.28em]">Hotel &amp; Sanctuary</span>
+        </span>
+      </a>
+
+      <div class="hidden items-center gap-7 lg:flex">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="tentang.html" class="nav-link">Tentang Kami</a>
+        <a href="kamar.html" class="nav-link">Kamar &amp; Suite</a>
+        <a href="fasilitas.html" class="nav-link" aria-current="page">Fasilitas</a>
+        <a href="galeri.html" class="nav-link">Galeri</a>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="kontak.html#formulir-reservasi" class="nav-cta hidden min-h-[42px] items-center gap-2 rounded-full border px-5 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-all duration-300 sm:inline-flex">
+          <span>Reservasi</span>
+          <i data-lucide="arrow-up-right" class="h-3.5 w-3.5" aria-hidden="true"></i>
+        </a>
+        <button id="mobile-menu-toggle" type="button" class="mobile-menu-btn inline-flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/25 lg:hidden" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi">
+          <i data-lucide="menu" class="h-5 w-5" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-drawer" class="mobile-drawer border-t border-charcoal/10 bg-ivory text-charcoal lg:hidden" hidden>
+      <div class="mx-auto flex max-w-7xl flex-col gap-1 px-5 py-6">
+        <a href="index.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Beranda</a>
+        <a href="tentang.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Tentang Kami</a>
+        <a href="kamar.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Kamar &amp; Suite</a>
+        <a href="fasilitas.html" class="rounded-xl bg-cream/70 px-4 py-3 text-sm font-medium text-forest" aria-current="page">Fasilitas</a>
+        <a href="galeri.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Galeri</a>
+        <a href="kontak.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Kontak &amp; Reservasi</a>
+        <div class="mt-4 pt-4 border-t border-charcoal/10">
+          <a href="kontak.html#formulir-reservasi" class="btn-primary w-full">Simulasi Reservasi</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- Hero Intro -->
+    <section class="pt-16 pb-16 lg:pt-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-10">
+        <div class="max-w-3xl hero-reveal">
+          <p class="eyebrow-label">Fasilitas &amp; Pengalaman</p>
+          <h1 class="editorial-heading mt-4 text-4xl sm:text-6xl">
+            Segala yang Anda Butuhkan untuk Perjalanan <span class="script-accent text-forest">Istimewa.</span>
+          </h1>
+          <p class="mt-4 text-base leading-relaxed text-charcoal/75">
+            Setiap fasilitas dirancang untuk melengkapi jeda istirahat Anda—mulai dari meja makan Nusantara, kolam infinity yang tenang, perawatan botani, hingga kurasi jelajah destinasi Indonesia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll-Pinned Storytelling Showcase -->
+    <section class="pb-24">
+      <div data-pin-stage class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[0.82fr_1.18fr] lg:items-start lg:px-10">
+        <aside data-pin-col class="rounded-2xl border border-charcoal/10 bg-cream/70 p-7 sm:p-8">
+          <p class="eyebrow-label">Panduan Fasilitas</p>
+          <h2 class="mt-4 font-serif text-3xl text-charcoal">Empat Pilar Ruang &amp; Layanan</h2>
+          <p class="mt-3 text-sm leading-relaxed text-charcoal/75">
+            Gulir untuk menelusuri detail setiap fasilitas utama, jam operasional ilustratif, serta suasana foto asli dari berbagai destinasi di Indonesia.
+          </p>
+          <ul class="mt-6 space-y-3 border-t border-charcoal/10 pt-5 text-sm">
+            <li><a href="#fasilitas-01" data-facility-nav class="is-active flex items-center justify-between text-charcoal/80 transition-colors hover:text-forest"><span>01. Restoran &amp; Kuliner Nusantara</span><i data-lucide="arrow-right" class="h-4 w-4 text-gold"></i></a></li>
+            <li><a href="#fasilitas-02" data-facility-nav class="flex items-center justify-between text-charcoal/80 transition-colors hover:text-forest"><span>02. Kolam Renang &amp; Relaksasi</span><i data-lucide="arrow-right" class="h-4 w-4 text-gold"></i></a></li>
+            <li><a href="#fasilitas-03" data-facility-nav class="flex items-center justify-between text-charcoal/80 transition-colors hover:text-forest"><span>03. Spa &amp; Wellness</span><i data-lucide="arrow-right" class="h-4 w-4 text-gold"></i></a></li>
+            <li><a href="#fasilitas-04" data-facility-nav class="flex items-center justify-between text-charcoal/80 transition-colors hover:text-forest"><span>04. Eksplorasi Destinasi</span><i data-lucide="arrow-right" class="h-4 w-4 text-gold"></i></a></li>
+          </ul>
+          <a href="kontak.html#formulir-reservasi" class="btn-primary mt-8 w-full">Rencanakan Simulasi Menginap</a>
+        </aside>
+
+        <div data-pin-content class="space-y-12">
+          <!-- 01 -->
+          <article id="fasilitas-01" data-parallax-stage class="relative isolate overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <div class="facility-media-frame reveal-image relative aspect-[16/10] w-full overflow-hidden isolate bg-cream">
+              <img src="./assets/images/facility-dining-nusantara.webp" alt="Sajian kopi pagi dan minuman tropis segar di meja restoran Bali" width="1024" height="683" data-parallax-layer="bg" data-parallax-range="9" class="parallax-media absolute -top-[14%] left-0 h-[128%] w-full object-cover">
+            </div>
+            <div class="reveal-text p-7 sm:p-9">
+              <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold">01 &bull; 06.30 – 22.00 WITA</span>
+              <h3 class="mt-2 font-serif text-3xl text-charcoal">Restoran &amp; Kuliner Nusantara</h3>
+              <p class="mt-3 text-sm leading-relaxed text-charcoal/75">
+                Menghidangkan sarapan tropis segar, seduhan kopi single-origin dari Jawa Barat hingga Toraja, serta sajian rempah Nusantara yang dimasak perlahan menggunakan bahan petani lokal.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Sarapan &amp; Makan Malam</span>
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Kopi &amp; Teh Artisan</span>
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Teras Taman Terbuka</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article id="fasilitas-02" data-parallax-stage class="relative isolate overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <div class="facility-media-frame reveal-image relative aspect-[16/10] w-full overflow-hidden isolate bg-cream">
+              <img src="./assets/images/facility-infinity-pool.webp" alt="Kolam renang infinity bertepi batu gelap dengan dek kayu jati di Bali" width="1200" height="800" loading="lazy" decoding="async" data-parallax-layer="bg" data-parallax-range="9" class="parallax-media absolute -top-[14%] left-0 h-[128%] w-full object-cover">
+            </div>
+            <div class="reveal-text p-7 sm:p-9">
+              <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold">02 &bull; 06.00 – 20.00 WITA</span>
+              <h3 class="mt-2 font-serif text-3xl text-charcoal">Kolam Renang &amp; Relaksasi</h3>
+              <p class="mt-3 text-sm leading-relaxed text-charcoal/75">
+                Kolam infinity berbingkai batu alam gelap dan dek kayu jati dengan deretan kursi berjemur di bawah kanopi teduh. Suasana tenang dijaga sepanjang hari untuk kenyamanan tamu beristirahat.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Infinity Pool</span>
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Dek Kayu &amp; Daybed</span>
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Minuman Segar Tepi Kolam</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article id="fasilitas-03" data-parallax-stage class="relative isolate overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <div class="facility-media-frame reveal-image relative aspect-[16/10] w-full overflow-hidden isolate bg-cream">
+              <img src="./assets/images/facility-spa-wellness.webp" alt="Bunga kamboja dan kembang sepatu dalam mangkuk air kaca untuk ritual spa di Ubud" width="1200" height="800" loading="lazy" decoding="async" data-parallax-layer="bg" data-parallax-range="9" class="parallax-media absolute -top-[14%] left-0 h-[128%] w-full object-cover">
+            </div>
+            <div class="reveal-text p-7 sm:p-9">
+              <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold">03 &bull; 09.00 – 21.00 WITA</span>
+              <h3 class="mt-2 font-serif text-3xl text-charcoal">Spa &amp; Wellness</h3>
+              <p class="mt-3 text-sm leading-relaxed text-charcoal/75">
+                Bilik perawatan alami yang mengandalkan pijat tradisional Indonesia, kompres rempah hangat, dan rendaman bunga segar untuk meredakan lelah perjalanan.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Pijat Tradisional Bali &amp; Jawa</span>
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Lulur Botani Alami</span>
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Teh Jahe Hangat</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article id="fasilitas-04" data-parallax-stage class="relative isolate overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <div class="facility-media-frame reveal-image relative aspect-[16/10] w-full overflow-hidden isolate bg-cream">
+              <img src="./assets/images/facility-destination-labuan-bajo.webp" alt="Senja keemasan di teluk Labuan Bajo dengan deretan perahu phinisi" width="1200" height="794" loading="lazy" decoding="async" data-parallax-layer="bg" data-parallax-range="9" class="parallax-media absolute -top-[14%] left-0 h-[128%] w-full object-cover">
+            </div>
+            <div class="reveal-text p-7 sm:p-9">
+              <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold">04 &bull; 07.00 – 19.00 WITA</span>
+              <h3 class="mt-2 font-serif text-3xl text-charcoal">Eksplorasi Destinasi</h3>
+              <p class="mt-3 text-sm leading-relaxed text-charcoal/75">
+                Layanan kurasi rencana perjalanan menuju desa pengrajin Ubud, kebun teh dataran tinggi Bandung, pesisir Lombok, warisan keraton Yogyakarta, hingga wisata bahari Labuan Bajo.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Jalan Pagi Budaya</span>
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Kurasi Rute Nusantara</span>
+                <span class="rounded-full bg-ivory px-3.5 py-1.5 text-forest">Pemandu Lokal</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secondary Amenities Grid -->
+    <section class="bg-cream/65 py-16 border-t border-charcoal/10">
+      <div class="mx-auto max-w-7xl px-5 lg:px-10">
+        <h2 class="editorial-heading text-3xl sm:text-4xl">Layanan Pendukung Selama Menginap</h2>
+        <div class="stagger-group mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="stagger-item rounded-2xl border border-charcoal/10 bg-white p-6">
+            <i data-lucide="wifi" class="h-5 w-5 text-forest" aria-hidden="true"></i>
+            <h3 class="mt-4 font-serif text-xl text-charcoal">Wi-Fi Nirkabel</h3>
+            <p class="mt-2 text-xs leading-relaxed text-charcoal/70">Koneksi stabil di seluruh area kamar, vila, dan teras baca.</p>
+          </div>
+          <div class="stagger-item rounded-2xl border border-charcoal/10 bg-white p-6">
+            <i data-lucide="book-open" class="h-5 w-5 text-forest" aria-hidden="true"></i>
+            <h3 class="mt-4 font-serif text-xl text-charcoal">Ruang Baca &amp; Teh</h3>
+            <p class="mt-2 text-xs leading-relaxed text-charcoal/70">Koleksi buku arsitektur Nusantara dan sudut tenang di sore hari.</p>
+          </div>
+          <div class="stagger-item rounded-2xl border border-charcoal/10 bg-white p-6">
+            <i data-lucide="car" class="h-5 w-5 text-forest" aria-hidden="true"></i>
+            <h3 class="mt-4 font-serif text-xl text-charcoal">Antar-Jemput Ilustratif</h3>
+            <p class="mt-2 text-xs leading-relaxed text-charcoal/70">Konsep layanan penjemputan terjadwal dari bandara terdekat.</p>
+          </div>
+          <div class="stagger-item rounded-2xl border border-charcoal/10 bg-white p-6">
+            <i data-lucide="bell" class="h-5 w-5 text-forest" aria-hidden="true"></i>
+            <h3 class="mt-4 font-serif text-xl text-charcoal">Bantuan Tamu 24 Jam</h3>
+            <p class="mt-2 text-xs leading-relaxed text-charcoal/70">Resepsionis siap mendampingi kebutuhan informasi tamu sepanjang waktu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-charcoal text-ivory pt-16 pb-10">
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+      <div class="grid gap-10 border-b border-ivory/15 pb-12 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-ivory p-1.5 shadow-sm">
+              <img src="./assets/icons/brand-logo.webp" alt="Logo Faktura Hotel" width="32" height="32" class="h-full w-full object-contain">
+            </span>
+            <span class="font-serif text-xl tracking-[0.18em]">FAKTURA HOTEL</span>
+          </a>
+          <p class="mt-4 text-sm leading-relaxed text-ivory/70">Konsep sanctuary tropis kontemporer Nusantara yang mengedepankan ketenangan ruang dan keramahan Indonesia.</p>
+        </div>
+        <div>
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Navigasi Halaman</h2>
+          <ul class="mt-4 space-y-2.5 text-sm text-ivory/75">
+            <li><a href="index.html" class="hover:text-gold transition-colors">Beranda</a></li>
+            <li><a href="tentang.html" class="hover:text-gold transition-colors">Tentang Kami</a></li>
+            <li><a href="kamar.html" class="hover:text-gold transition-colors">Kamar &amp; Suite</a></li>
+            <li><a href="fasilitas.html" class="hover:text-gold transition-colors">Fasilitas</a></li>
+            <li><a href="galeri.html" class="hover:text-gold transition-colors">Galeri</a></li>
+            <li><a href="kontak.html" class="hover:text-gold transition-colors">Kontak &amp; Reservasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Lokasi &amp; Kontak Ilustratif</h2>
+          <ul class="mt-4 space-y-2.5 text-sm text-ivory/75">
+            <li>Jl. Raya Kedewatan No. 88 (Lokasi Fiktif)</li>
+            <li>Ubud, Gianyar, Bali 80571, Indonesia</li>
+            <li>Telp: +62 361 000 0198 (Ilustratif)</li>
+            <li>Email: reservasi@fakturabali.example</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Identitas Proyek Akademik</h2>
+          <p class="mt-4 text-sm font-medium text-ivory">Dibuat untuk tugas mata kuliah Literasi Digital.</p>
+          <p class="mt-2 text-xs leading-relaxed text-ivory/65">Dikembangkan oleh Kelompok Pengembang Faktura Hotel.</p>
+          <a href="docs/ASSET_SOURCES.md" class="mt-3 inline-flex items-center gap-1.5 text-xs text-gold underline underline-offset-4 hover:text-ivory">
+            <span>Dokumentasi Sumber Aset</span>
+            <i data-lucide="external-link" class="h-3.5 w-3.5" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+      <div class="mt-8 flex flex-col gap-4 text-xs text-ivory/55 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; <span data-current-year>2026</span> Faktura Hotel &mdash; Proyek Website Profil Hotel Fiktif.</p>
+        <p>Dibuat untuk tugas mata kuliah Literasi Digital.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top-btn" type="button" class="scroll-top-btn is-hidden fixed bottom-6 right-6 z-40 inline-flex h-12 w-12 items-center justify-center rounded-full bg-forest text-ivory shadow-editorial hover:bg-charcoal" aria-label="Kembali ke atas halaman">
+    <i data-lucide="arrow-up" class="h-5 w-5" aria-hidden="true"></i>
+  </button>
+
+  <script src="./js/vendor/gsap.min.js" defer></script>
+  <script src="./js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="./js/vendor/lucide.min.js" defer></script>
+  <script src="./js/bundle.js" defer></script>
+</body>
+</html>

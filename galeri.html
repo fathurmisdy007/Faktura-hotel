@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeri | Faktura Hotel — Dokumentasi Ruang &amp; Destinasi Indonesia</title>
+  <meta name="description" content="Kurasi galeri fotografi hotel, vila, arsitektur Bali & Jawa, serta lanskap destinasi Indonesia dengan filter kategori dan lightbox interaktif.">
+  <meta name="theme-color" content="#24382D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Galeri | Faktura Hotel">
+  <meta property="og:description" content="Dokumentasi visual suasana ruang, kolam, arsitektur, dan destinasi Nusantara.">
+  <meta property="og:image" content="./assets/images/gallery-ubud-terrace.webp">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="./assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tailwind.css">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="bg-ivory font-sans text-charcoal antialiased">
+  <a href="#konten-utama" class="skip-link">Lewati ke konten utama</a>
+
+  <header id="site-header" class="site-header is-solid sticky inset-x-0 top-0 z-50 border-b">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-10" aria-label="Navigasi utama">
+      <a href="index.html" class="flex items-center gap-3 group" aria-label="Faktura Hotel, kembali ke Beranda">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full bg-ivory/95 p-1.5 shadow-sm ring-1 ring-gold/35 transition-transform duration-300 group-hover:scale-105">
+          <img src="./assets/icons/brand-logo.webp" alt="Logo Faktura Hotel" width="32" height="32" class="h-full w-full object-contain">
+        </span>
+        <span class="leading-none">
+          <span class="block font-serif text-lg font-medium tracking-[0.18em]">FAKTURA</span>
+          <span class="nav-brand-sub mt-1 block text-[9px] font-medium uppercase tracking-[0.28em]">Hotel &amp; Sanctuary</span>
+        </span>
+      </a>
+
+      <div class="hidden items-center gap-7 lg:flex">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="tentang.html" class="nav-link">Tentang Kami</a>
+        <a href="kamar.html" class="nav-link">Kamar &amp; Suite</a>
+        <a href="fasilitas.html" class="nav-link">Fasilitas</a>
+        <a href="galeri.html" class="nav-link" aria-current="page">Galeri</a>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="kontak.html#formulir-reservasi" class="nav-cta hidden min-h-[42px] items-center gap-2 rounded-full border px-5 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-all duration-300 sm:inline-flex">
+          <span>Reservasi</span>
+          <i data-lucide="arrow-up-right" class="h-3.5 w-3.5" aria-hidden="true"></i>
+        </a>
+        <button id="mobile-menu-toggle" type="button" class="mobile-menu-btn inline-flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/25 lg:hidden" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi">
+          <i data-lucide="menu" class="h-5 w-5" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-drawer" class="mobile-drawer border-t border-charcoal/10 bg-ivory text-charcoal lg:hidden" hidden>
+      <div class="mx-auto flex max-w-7xl flex-col gap-1 px-5 py-6">
+        <a href="index.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Beranda</a>
+        <a href="tentang.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Tentang Kami</a>
+        <a href="kamar.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Kamar &amp; Suite</a>
+        <a href="fasilitas.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Fasilitas</a>
+        <a href="galeri.html" class="rounded-xl bg-cream/70 px-4 py-3 text-sm font-medium text-forest" aria-current="page">Galeri</a>
+        <a href="kontak.html" class="rounded-xl px-4 py-3 text-sm font-medium text-charcoal/80 hover:bg-cream/60">Kontak &amp; Reservasi</a>
+        <div class="mt-4 pt-4 border-t border-charcoal/10">
+          <a href="kontak.html#formulir-reservasi" class="btn-primary w-full">Simulasi Reservasi</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="pt-16 pb-10 lg:pt-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-10">
+        <div class="max-w-3xl hero-reveal">
+          <p class="eyebrow-label">Arsip Visual</p>
+          <h1 class="editorial-heading mt-4 text-4xl sm:text-6xl">
+            Setiap Sudut Menyimpan <span class="script-accent text-forest">Cerita.</span>
+          </h1>
+          <p class="mt-4 text-base leading-relaxed text-charcoal/75">
+            Kumpulan fotografi nyata dari Ubud, Nusa Dua, Pemuteran, Bandung Selatan, Yogyakarta, Lombok, dan Labuan Bajo yang mengilustrasikan atmosfer Faktura Hotel. Klik foto untuk melihat keterangan sumber serta lokasi asli dalam lightbox.
+          </p>
+        </div>
+
+        <div class="mt-10 flex flex-wrap gap-2" role="group" aria-label="Filter kategori galeri">
+          <button type="button" data-gallery-filter="semua" aria-pressed="true" class="rounded-full bg-forest px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-ivory transition-colors">Semua Foto</button>
+          <button type="button" data-gallery-filter="kamar" aria-pressed="false" class="rounded-full border border-charcoal/20 bg-white px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-charcoal/75 transition-colors hover:border-forest hover:text-forest">Kamar &amp; Vila</button>
+          <button type="button" data-gallery-filter="arsitektur" aria-pressed="false" class="rounded-full border border-charcoal/20 bg-white px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-charcoal/75 transition-colors hover:border-forest hover:text-forest">Arsitektur</button>
+          <button type="button" data-gallery-filter="kolam" aria-pressed="false" class="rounded-full border border-charcoal/20 bg-white px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-charcoal/75 transition-colors hover:border-forest hover:text-forest">Kolam &amp; Lanskap</button>
+          <button type="button" data-gallery-filter="destinasi" aria-pressed="false" class="rounded-full border border-charcoal/20 bg-white px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-charcoal/75 transition-colors hover:border-forest hover:text-forest">Destinasi Nusantara</button>
+        </div>
+        <p id="gallery-filter-count" class="mt-4 text-xs uppercase tracking-[0.16em] text-olive"></p>
+      </div>
+    </section>
+
+    <section class="pb-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-10">
+        <div class="stagger-group grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article data-gallery-card data-gallery-id="gal-hero-pool" data-category="kolam" class="stagger-item group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/hero-ubud-resort.webp" alt="Kolam renang infinity di Ubud yang memantulkan pepohonan dan langit pagi" width="1920" height="1282" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Ubud, Bali</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Cermin Lembah di Pagi Hari</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-pavilion-ubud" data-category="arsitektur" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/intro-ubud-pavilion.webp" alt="Pavilion lobi terbuka bergaya Bali dengan pilar batu pucat" width="1200" height="780" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Ubud, Bali</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Pavilion Terbuka &amp; Gong</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-canopy-suite" data-category="kamar" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/room-canopy-suite.webp" alt="Interior kamar suite dengan tempat tidur kanopi berukir kayu" width="1200" height="801" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Nusa Dua, Bali</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Keteduhan Anyaman Bambu</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-bandung-tea" data-category="destinasi" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/intro-bandung-highlands.webp" alt="Perbukitan perkebunan teh hijau di Bandung Selatan" width="1200" height="751" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Bandung Selatan, Jawa Barat</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Hamparan Hijau Dataran Tinggi</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-lombok-sunset" data-category="destinasi" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/intro-lombok-coast.webp" alt="Matahari terbenam di pesisir Gili Trawangan Lombok" width="1200" height="800" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Gili Trawangan, Lombok</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Senja Tenang di Pesisir Lombok</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-labuan-bajo" data-category="destinasi" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/facility-destination-labuan-bajo.webp" alt="Pemandangan matahari terbenam di teluk Labuan Bajo Flores" width="1200" height="794" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Labuan Bajo, NTT</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Pelayaran Senja Labuan Bajo</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-terrace-pond" data-category="arsitektur" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/gallery-ubud-terrace.webp" alt="Sepasang kursi kayu jati di tepi kolam teratai Ubud" width="1200" height="784" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Ubud, Bali</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Sudut Teh di Tepi Teratai</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-jogja-courtyard" data-category="destinasi" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/intro-yogyakarta-heritage.webp" alt="Bangunan heritage berlengkung di Taman Sari Yogyakarta" width="1200" height="1356" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Taman Sari, Yogyakarta</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Halaman Batu Warisan Jawa</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-pavilion-lagoon" data-category="kamar" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/room-pavilion-terrace.webp" alt="Kamar suite modern dengan akses teras langsung menuju kolam laguna" width="1200" height="809" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Nusa Dua, Bali</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Teras Pribadi Tepi Laguna</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-bali-gate" data-category="arsitektur" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/gallery-bali-architecture.webp" alt="Gerbang tradisional Bali berukir batu dan pintu kayu diapit pohon kamboja" width="1200" height="1357" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Ubud, Bali</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Gerbang Pahat &amp; Kamboja</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-twilight-villa" data-category="kolam" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/room-presidential-villa.webp" alt="Vila beratap tinggi saat senja dengan pantulan lampu hangat di kolam" width="1024" height="680" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Pemuteran, Bali</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Refleksi Senja Pavilion Utama</h2>
+              </div>
+            </button>
+          </article>
+
+          <article data-gallery-card data-gallery-id="gal-spa-flowers" data-category="kolam" class="group overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-card">
+            <button type="button" data-open-lightbox class="block w-full text-left">
+              <div class="reveal-image aspect-[4/3] overflow-hidden bg-cream">
+                <img src="./assets/images/facility-spa-wellness.webp" alt="Bunga kamboja dan kembang sepatu mengambang di mangkuk air kaca" width="1200" height="800" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </div>
+              <div class="p-5">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-olive">Ubud, Bali</span>
+                <h2 class="mt-1 font-serif text-2xl text-charcoal">Ketenangan Ritual Botani</h2>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-charcoal text-ivory pt-16 pb-10">
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+      <div class="grid gap-10 border-b border-ivory/15 pb-12 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-ivory p-1.5 shadow-sm">
+              <img src="./assets/icons/brand-logo.webp" alt="Logo Faktura Hotel" width="32" height="32" class="h-full w-full object-contain">
+            </span>
+            <span class="font-serif text-xl tracking-[0.18em]">FAKTURA HOTEL</span>
+          </a>
+          <p class="mt-4 text-sm leading-relaxed text-ivory/70">Konsep sanctuary tropis kontemporer Nusantara yang mengedepankan ketenangan ruang dan keramahan Indonesia.</p>
+        </div>
+        <div>
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Navigasi Halaman</h2>
+          <ul class="mt-4 space-y-2.5 text-sm text-ivory/75">
+            <li><a href="index.html" class="hover:text-gold transition-colors">Beranda</a></li>
+            <li><a href="tentang.html" class="hover:text-gold transition-colors">Tentang Kami</a></li>
+            <li><a href="kamar.html" class="hover:text-gold transition-colors">Kamar &amp; Suite</a></li>
+            <li><a href="fasilitas.html" class="hover:text-gold transition-colors">Fasilitas</a></li>
+            <li><a href="galeri.html" class="hover:text-gold transition-colors">Galeri</a></li>
+            <li><a href="kontak.html" class="hover:text-gold transition-colors">Kontak &amp; Reservasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Lokasi &amp; Kontak Ilustratif</h2>
+          <ul class="mt-4 space-y-2.5 text-sm text-ivory/75">
+            <li>Jl. Raya Kedewatan No. 88 (Lokasi Fiktif)</li>
+            <li>Ubud, Gianyar, Bali 80571, Indonesia</li>
+            <li>Telp: +62 361 000 0198 (Ilustratif)</li>
+            <li>Email: reservasi@fakturabali.example</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Identitas Proyek Akademik</h2>
+          <p class="mt-4 text-sm font-medium text-ivory">Dibuat untuk tugas mata kuliah Literasi Digital.</p>
+          <p class="mt-2 text-xs leading-relaxed text-ivory/65">Dikembangkan oleh Kelompok Pengembang Faktura Hotel.</p>
+          <a href="docs/ASSET_SOURCES.md" class="mt-3 inline-flex items-center gap-1.5 text-xs text-gold underline underline-offset-4 hover:text-ivory">
+            <span>Dokumentasi Sumber Aset</span>
+            <i data-lucide="external-link" class="h-3.5 w-3.5" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+      <div class="mt-8 flex flex-col gap-4 text-xs text-ivory/55 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; <span data-current-year>2026</span> Faktura Hotel &mdash; Proyek Website Profil Hotel Fiktif.</p>
+        <p>Dibuat untuk tugas mata kuliah Literasi Digital.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="gallery-lightbox" class="modal-backdrop fixed inset-0 z-[75] flex items-center justify-center bg-charcoal/90 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="relative w-full max-w-5xl">
+      <button type="button" data-close-lightbox class="absolute -top-12 right-0 inline-flex h-10 w-10 items-center justify-center rounded-full border border-ivory/30 text-ivory transition-colors hover:bg-ivory hover:text-charcoal" aria-label="Tutup lightbox">
+        <i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i>
+      </button>
+
+      <div class="overflow-hidden rounded-2xl bg-charcoal border border-ivory/15 shadow-editorial">
+        <div class="relative aspect-[16/10] bg-charcoal">
+          <img id="lightbox-image" src="./assets/images/hero-ubud-resort.webp" alt="" width="1920" height="1282" class="h-full w-full object-contain">
+          <button id="lightbox-prev" type="button" class="absolute left-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-charcoal/70 text-ivory transition-colors hover:bg-gold hover:text-charcoal" aria-label="Foto sebelumnya">
+            <i data-lucide="chevron-left" class="h-5 w-5" aria-hidden="true"></i>
+          </button>
+          <button id="lightbox-next" type="button" class="absolute right-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-charcoal/70 text-ivory transition-colors hover:bg-gold hover:text-charcoal" aria-label="Foto berikutnya">
+            <i data-lucide="chevron-right" class="h-5 w-5" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="bg-ivory p-5 sm:p-6 text-charcoal">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs uppercase tracking-[0.18em] text-olive">
+            <span id="lightbox-location"></span>
+            <span id="lightbox-counter" class="font-semibold text-forest"></span>
+          </div>
+          <h3 id="lightbox-title" class="mt-2 font-serif text-2xl text-charcoal"></h3>
+          <p id="lightbox-caption" class="mt-1.5 text-sm text-charcoal/75"></p>
+          <p id="lightbox-credit" class="mt-2 text-[11px] text-charcoal/55"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button id="scroll-top-btn" type="button" class="scroll-top-btn is-hidden fixed bottom-6 right-6 z-40 inline-flex h-12 w-12 items-center justify-center rounded-full bg-forest text-ivory shadow-editorial hover:bg-charcoal" aria-label="Kembali ke atas halaman">
+    <i data-lucide="arrow-up" class="h-5 w-5" aria-hidden="true"></i>
+  </button>
+
+  <script src="./js/vendor/gsap.min.js" defer></script>
+  <script src="./js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="./js/vendor/lucide.min.js" defer></script>
+  <script src="./js/bundle.js" defer></script>
+</body>
+</html>
